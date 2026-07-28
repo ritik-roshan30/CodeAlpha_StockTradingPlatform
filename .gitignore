@@ -1,0 +1,11 @@
+# IntelliJ IDEA
+.idea/
+
+# Compiled output
+out/
+
+# Project file
+*.iml
+
+# Java compiled files
+*.class
