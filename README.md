@@ -1,36 +1,92 @@
-# Stock Trading Platform
+# 📈 CodeAlpha Stock Trading Platform
 
-## Description
-A Java-based Stock Trading Platform developed as part of the CodeAlpha Java Programming Internship. This application allows users to buy and sell stocks, manage their portfolio, and track their account balance through a menu-driven console interface.
+A console-based Stock Trading Platform developed using Java and Object-Oriented Programming (OOP) concepts.
 
-## Features
-- View Available Stocks
-- Buy Stocks
-- Sell Stocks
-- Portfolio Management
-- Quantity Management
-- Portfolio Value Calculation
-- User Balance Management
+This project simulates a basic stock market environment where users can view available stocks, buy stocks, manage their portfolio, and sell stocks.
 
-## Technologies Used
+---
+
+## 🚀 Features
+
+- View available stocks with price and quantity
+- Buy stocks from the market
+- Sell owned stocks
+- Manage user portfolio
+- Calculate total portfolio value
+- Track available balance
+- Menu-driven console interface
+
+---
+
+## 🛠 Technologies Used
+
 - Java
 - Object-Oriented Programming (OOP)
-- ArrayList
-- Scanner
+- ArrayList Collections
+- Scanner Class
 - IntelliJ IDEA
 
-## Project Structure
+---
 
-src
-├── Main.java
-├── Stock.java
-├── Portfolio.java
-└── StockMarket.java
+## 📂 Project Structure
+```text
+CodeAlpha_StockTradingPlatform
+│
+├── src
+│   ├── Main.java
+│   ├── Stock.java
+│   ├── StockMarket.java
+│   ├── Portfolio.java
+│   └── User.java
+│
+├── README.md
+└── .gitignore
+---
 
-## How to Run
-1. Open the project in IntelliJ IDEA.
-2. Run `Main.java`.
-3. Follow the menu displayed in the console.
+## ▶️ How to Run
 
-## Author
-**Ritik Singh**
+1. Clone the repository
+
+```bash
+git clone https://github.com/ritik-roshan30/CodeAlpha_StockTradingPlatform.git
+
+2. Open the project in IntelliJ IDEA.
+
+3. Run the `Main.java` file.
+
+4. Use the console menu to perform stock trading operations.
+---
+
+## 💻 Sample Output
+
+```text
+===== Stock Trading Platform =====
+
+1. View Available Stocks
+2. Buy Stock
+3. View Portfolio
+4. Sell Stock
+5. Exit
+
+Available Stocks:
+
+TCS - Tata Consultancy : ₹3500
+INFY - Infosys : ₹1600
+---
+
+## 🎯 Learning Outcomes
+
+- Understanding Java Object-Oriented Programming (OOP) concepts
+- Working with classes and objects
+- Using ArrayList for data management
+- Implementing stock buying and selling logic
+- Managing user portfolio and balance calculation
+- Building a menu-driven console application
+---
+
+## 👨‍💻 Author
+
+**Ritik Roshan**
+
+MCA Student | Java Developer
+
